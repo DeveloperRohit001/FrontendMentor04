@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <!-- displays site properly based on user's device -->
+
+  <link rel="icon" type="image/png" sizes="32x32" href="./assets/images/favicon-32x32.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@100..900&display=swap" rel="stylesheet">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@100..900&family=Young+Serif&display=swap"
+    rel="stylesheet">
+  <title>Frontend Mentor | Recipe page</title>
+
+  <!-- Feel free to remove these styles or customise in your own stylesheet 👍 -->
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+    }
+
+    .container {
+      margin: 90px;
+      background-color: hsl(30, 54%, 90%);
+      height: 350vh;
+      width: 85vw;
+      display: flex;
+      /* align-items: center; */
+      justify-content: center;
+    }
+
+    .white-box {
+      margin-top: 70px;
+      background-color: hsl(0, 0%, 100%);
+      height: 300vh;
+      width: 50vw;
+      border-radius: 16px;
+      display: flex;
+      flex-direction: column;
+    }
+
+
+    .omellete-img img {
+      margin: 34px 39px;
+      height: 43vh;
+      border-radius: 15px;
+    }
+
+    .omellete-recipe {
+      margin-left: 39px;
+
+    }
+
+    .omellete-recipe-heading {
+      font-family: "Outfit", Young Serif;
+      font-optical-sizing: auto;
+    }
+
+    .omellete-recipe-paragraph {
+      margin-top: 20px;
+    }
+
+    .omellete-recipe-preperation {
+      height: 28vh;
+      width: 44vw;
+      background-color: hsl(330, 100%, 98%);
+      border-radius: 15px;
+      /* margin-left: 20px; */
+      margin: 34px 0px;
+    }
+
+    .omellete-recipe-preperation1 h3 {
+      color: hsl(332, 51%, 32%);
+      margin-bottom: 13px;
+      padding-top: 15px;
+      /* margin:20px 0px; */
+    }
+
+    .omellete-recipe-preperation1 {
+      padding-left: 20px;
+    }
+
+    .omellete-recipe-preperation1 ul {
+      display: flex;
+      flex-direction: column;
+      gap: 13px;
+      padding-left: 13px;
+    }
+
+    .omellete-recipe-preperation1 ul li .item {
+      color: black;
+      font-size: 18px;
+      font-weight: bold;
+    }
+
+    .ingredients {
+      display: flex;
+      flex-direction: column;
+      gap: 13px;
+      height: 38vh;
+      width: 44vw;
+      padding-left: 13px;
+      border-bottom: 1px solid hsl(30, 10%, 34%);
+      margin-bottom: 10px;
+    }
+
+    .ingredients h2 {
+      color: hsl(332, 51%, 32%);
+      font-size: 27px;
+      margin-bottom: 10px;
+    }
+
+    .ingredients-list ul {
+      display: flex;
+      flex-direction: column;
+      gap: 13px;
+      padding-left: 13px;
+    }
+
+    .Instruction {
+      display: flex;
+      flex-direction: column;
+      gap: 13px;
+      height: 72vh;
+      width: 44vw;
+      padding-left: 13px;
+      border-bottom: 1px solid hsl(30, 10%, 34%);
+      margin-top: 30px;
+    }
+
+    .Instruction h2 {
+      color: hsl(332, 51%, 32%);
+      font-size: 27px;
+      margin-bottom: 10px;
+    }
+
+    .instruction-list ol {
+      display: flex;
+      flex-direction: column;
+      gap: 13px;
+      padding-left: 16px;
+    }
+
+    .instruction-list ol li .item {
+      color: black;
+      font-size: 18px;
+      font-weight: bold;
+    }
+    .instruction-list ol li::marker{
+      color:hsl(14, 45%, 36%);
+      font-weight: 600;
+      padding-right:20px;
+    }
+    .nutrition {
+      height: 42vh;
+      width: 44vw;
+      padding-left: 13px;
+      margin-top: 30px;
+    }
+
+    .nutrition h2 {
+      color: hsl(332, 51%, 32%);
+      font-size: 27px;
+      margin-bottom: 10px;
+      margin-top: 15px;
+    }
+
+    .nutrition-count {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      /* height:33vh; */
+      width: 35vw;
+      margin-top: 25px;
+    }
+
+    .nutrition-name {
+      display: flex;
+      flex-direction: column;
+      gap: 15px;
+    }
+
+    .nutrition-value {
+      display: flex;
+      flex-direction: column;
+      gap: 15px;
+    }
+    .nutrition-value .value{
+      color:hsl(14, 45%, 36%);
+      font-weight: bold;
+    }
+    .line{
+      width:250px;
+    }
+  </style>
+</head>
+
+<body>
+  <div class="container">
+    <div class="white-box">
+      <div class="omellete-img">
+        <img src="assets/images/image-omelette.jpeg">
+      </div>
+      <div class="omellete-recipe">
+        <div class="omellete-recipe-heading">
+          <h1>
+            Simple Omelette Recipe
+          </h1>
+        </div>
+        <div class="omellete-recipe-paragraph">
+          An easy and quick dish, perfect for any meal. This classic omelette combines beaten eggs cooked
+          to perfection, optionally filled with your choice of cheese, vegetables, or meats.
+        </div>
+        <div class="omellete-recipe-preperation">
+          <div class="omellete-recipe-preperation1">
+            <h3>Preperation Time</h3>
+            <ul>
+              <li><span class="item">Total:</span> Approximately 10 minutes</li>
+              <li><span class="item">Preperation:</span> 5 Minutes</li>
+              <li><span class="item">Cooking:</span> 5 Minutes</li>
+            </ul>
+          </div>
+        </div>
+        <div class="ingredients">
+          <h2>
+            Ingredients
+          </h2>
+          <div class="ingredients-list">
+            <ul>
+              <li> 2-3 large eggs</li>
+              <li>Salt, to taste</li>
+              <li> Pepper, to taste</li>
+              <li>1 tablespoon of butter or oil</li>
+              <li>Optional fillings: cheese, diced vegetables, cooked meats, herbs</li>
+            </ul>
+          </div>
+        </div>
+        <div class="Instruction">
+          <h2>Instructions</h2>
+          <div class="instruction-list">
+            <ol>
+              <li><span class="item">Beat the eggs:</span> In a bowl, beat the eggs with a pinch of salt and pepper
+                until they are well mixed.
+                You can add a tablespoon of water or milk for a fluffier texture.</li>
+              <li><span class="item">Heat the pan:</span> Place a non-stick frying pan over medium heat and add butter
+                or oil.</li>
+              <li><span class="item">Heat the pan:</span>Place a non-stick frying pan over medium heat and add butter or
+                oil.</li>
+              <li><span class="item">Cook the omelette: </span>Once the butter is melted and bubbling, pour in the eggs.
+                Tilt the pan to ensure
+                the eggs evenly coat the surface.</li>
+              <li><span class="item">Add fillings (optional):</span> When the eggs begin to set at the edges but are
+                still slightly runny in the
+                middle, sprinkle your chosen fillings over one half of the omelette.</li>
+              <li><span class="item">Fold and serve: </span>As the omelette continues to cook, carefully lift one edge
+                and fold it over the
+                fillings. Let it cook for another minute, then slide it onto a plate.</li>
+              <li><span class="item">Enjoy: </span>Serve hot, with additional salt and pepper if needed.</li>
+            </ol>
+          </div>
+          <div class="nutrition">
+            <h2>Nutrition</h2>
+            <div class="nutrition-caption">
+              The table below shows nutritional values per serving without the additional fillings.
+            </div>
+            <div class="nutrition-count">
+              <div class="nutrition-name">
+                <span class="calories">Calories</span>
+                <hr class="line">
+                <span>Carbs</span>
+                <hr class="line">
+                <span>Protein</span>
+                <hr class="line">
+                <span>Fat</span>
+                <hr class="line">
+              </div>
+              <div class="nutrition-value">
+                <span class="calories value">277Kcal</span>
+                <hr class="line">
+                <span class="value">0</span>
+                <hr class="line">
+                <span class="value">20g</span>
+                <hr class="line">
+                <span class="value">22g</span>
+                <hr class="line">
+
+              </div>
+            </div>
+
+
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</body>
+
+</html>
